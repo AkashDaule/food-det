@@ -1,0 +1,399 @@
+.place-order{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 50px;
+    margin-top: 100px;
+}
+.place-order-left{
+    width: 100%;
+    max-width: max(30%,500px);
+}
+.place-order-left .title{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+.place-order-left input{
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    outline-color: tomato;
+}
+.place-order-left .multi-fields{
+    display: flex;
+    gap: 10px;
+}
+.place-order-right{
+    width: 100%;
+    max-width: max(40%, 500px);
+}
+.place-order .cart-total button{
+    margin-top: 30px;
+}
+
+/* Payment Section */
+.payment-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.payment-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #49557e;
+}
+
+.payment-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    font-size: 15px;
+    outline-color: tomato;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* UPI Payment Box */
+.upi-payment-box {
+    margin-top: 20px;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+}
+
+/* QR Code Container in PlaceOrder */
+.upi-payment-box .qr-code-container {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.upi-payment-box .qr-code-header {
+    margin-bottom: 20px;
+}
+
+.upi-payment-box .qr-code-header h3 {
+    margin: 0 0 5px 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+
+.upi-payment-box .qr-code-header p {
+    margin: 0;
+    font-size: 12px;
+    opacity: 0.9;
+    color: white;
+}
+
+.upi-payment-box .qr-code-wrapper {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.upi-payment-box .qr-code-image {
+    width: 250px;
+    height: 250px;
+    display: block;
+    object-fit: contain;
+}
+
+.upi-payment-box .qr-code-info {
+    margin: 20px 0;
+}
+
+.upi-payment-box .qr-amount {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 10px 0;
+    color: white;
+}
+
+.upi-payment-box .qr-payee-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+    color: white;
+}
+
+.upi-payment-box .qr-upi-id {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 10px 0;
+    word-break: break-all;
+    padding: 0 20px;
+    opacity: 0.9;
+    color: white;
+}
+
+.upi-payment-box .qr-instruction {
+    font-size: 14px;
+    opacity: 0.9;
+    margin: 10px 0;
+    color: white;
+}
+
+.upi-payment-box .qr-apps {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.upi-payment-box .qr-app-icon {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+.upi-payment-box h3 {
+    margin: 0 0 15px 0;
+    color: #ff4c24;
+    font-size: 18px;
+}
+
+.upi-id-display {
+    margin-bottom: 15px;
+}
+
+.upi-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #49557e;
+    margin-bottom: 8px;
+}
+
+.upi-id-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.upi-id {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ff4c24;
+    display: block;
+    word-break: break-all;
+}
+
+.copy-upi-btn {
+    padding: 12px 20px;
+    background-color: #ff4c24;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.copy-upi-btn:hover {
+    background-color: #e63900;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(255, 76, 36, 0.3);
+}
+
+.upi-amount {
+    margin: 15px 0;
+    font-size: 16px;
+    color: #49557e;
+}
+
+.upi-amount strong {
+    color: #ff4c24;
+    font-size: 18px;
+}
+
+.upi-confirm {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+.upi-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #49557e;
+}
+
+.upi-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #ff4c24;
+}
+
+.upi-instructions {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #fff;
+    border-left: 3px solid #ff4c24;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Cash on Delivery Info */
+.cod-info {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f0f8ff;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    color: #49557e;
+    font-size: 14px;
+}
+
+/* Button States */
+.place-order .cart-total button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.place-order .cart-total button.processing {
+    position: relative;
+}
+
+.place-order .cart-total button.processing::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Payment Status Section */
+.payment-status-section {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.payment-status {
+    text-align: center;
+}
+
+.payment-status p {
+    margin: 10px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.payment-status-pending p:first-child {
+    color: #ff9800;
+}
+
+.payment-status-success p:first-child {
+    color: #4caf50;
+}
+
+.payment-status-failed p:first-child {
+    color: #f44336;
+}
+
+.status-message {
+    font-size: 14px;
+    color: #666;
+    font-weight: normal !important;
+}
+
+.verify-payment-btn {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #ff4c24;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.verify-payment-btn:hover:not(:disabled) {
+    background-color: #e63900;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255, 76, 36, 0.3);
+}
+
+.verify-payment-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.payment-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+.payment-loading p {
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .place-order {
+        flex-direction: column;
+    }
+    
+    .place-order-left,
+    .place-order-right {
+        max-width: 100%;
+    }
+
+    .upi-id-container {
+        flex-direction: column;
+    }
+
+    .copy-upi-btn {
+        width: 100%;
+    }
+}

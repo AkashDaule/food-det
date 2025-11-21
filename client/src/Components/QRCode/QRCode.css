@@ -1,0 +1,100 @@
+.qr-code-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.qr-code-header {
+  margin-bottom: 20px;
+}
+
+.qr-code-header h3 {
+  margin: 0 0 5px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.qr-code-header p {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.qr-code-wrapper {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: inline-block;
+  margin: 20px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.qr-code-image {
+  width: 250px;
+  height: 250px;
+  display: block;
+}
+
+.qr-code-info {
+  margin: 20px 0;
+}
+
+.qr-amount {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.qr-payee-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+    color: #fff;
+}
+
+.qr-upi-id {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 10px 0;
+    word-break: break-all;
+    padding: 0 20px;
+    opacity: 0.9;
+}
+
+.qr-instruction {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 10px 0;
+}
+
+.qr-apps {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.qr-app-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+@media (max-width: 600px) {
+  .qr-code-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  .qr-code-container {
+    padding: 20px;
+  }
+}
+

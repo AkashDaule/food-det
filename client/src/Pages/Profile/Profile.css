@@ -1,0 +1,258 @@
+.profile-page {
+  display: flex;
+  gap: 32px;
+  margin-top: 80px;
+  flex-wrap: wrap;
+}
+
+.profile-sidebar {
+  flex: 0 0 280px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  padding: 24px;
+  height: fit-content;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.05);
+}
+
+.profile-user-card {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-user-card img {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: #fff4f2;
+  padding: 14px;
+}
+
+.profile-user-card h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.profile-user-card p,
+.profile-user-card span {
+  margin: 0;
+  color: #6b7280;
+}
+
+.profile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.profile-nav a {
+  color: #374151;
+  font-weight: 500;
+}
+
+.profile-logout {
+  width: 100%;
+  border: 1px solid #f87171;
+  background: rgba(248, 113, 113, 0.1);
+  color: #b91c1c;
+  border-radius: 16px;
+  padding: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-content {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.04);
+}
+
+.profile-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.profile-card header button {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.profile-card p {
+  color: #6b7280;
+  margin: 0;
+}
+
+.profile-order-highlight {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff5f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.profile-order-highlight button {
+  background: #ff4c24;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.profile-address-list {
+  display: grid;
+  gap: 16px;
+}
+
+.profile-address-card {
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.profile-address-card h4 {
+  margin: 0 0 8px;
+}
+
+.profile-address-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+}
+
+.profile-address-actions button {
+  border: none;
+  background: none;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-address-badge {
+  display: inline-block;
+  background: linear-gradient(120deg, #ff7a18, #ff4c24);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.profile-primary-btn {
+  margin-top: 16px;
+  background: linear-gradient(120deg, #ff7a18, #ff4c24);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-payment-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.profile-payment-card {
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+.profile-payment-card h4 {
+  margin: 0 0 8px;
+}
+
+.profile-feedback textarea {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 14px;
+  resize: vertical;
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+.profile-settings-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.profile-settings-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-weight: 500;
+  color: #374151;
+}
+
+.profile-settings-list li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 992px) {
+  .profile-sidebar {
+    flex: 1 1 100%;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .profile-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .profile-logout {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-page {
+    margin-top: 40px;
+  }
+
+  .profile-sidebar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-card {
+    border-radius: 18px;
+    padding: 18px;
+  }
+}
+

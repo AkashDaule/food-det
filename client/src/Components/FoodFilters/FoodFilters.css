@@ -1,0 +1,94 @@
+.food-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 16px 20px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.food-filters-left {
+  flex: 1;
+  min-width: 240px;
+}
+
+.food-filters-title {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.food-filters-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.food-filters-chip {
+  border: 1px solid #e0e0e0;
+  border-radius: 999px;
+  padding: 8px 16px;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.food-filters-chip.active {
+  border-color: #ff4c24;
+  background: rgba(255, 76, 36, 0.12);
+  color: #ff4c24;
+  font-weight: 600;
+}
+
+.food-filters-chip:hover {
+  border-color: #ff4c24;
+}
+
+.food-filters-clear {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff4c24;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.food-filters-clear:disabled {
+  color: rgba(0, 0, 0, 0.3);
+  cursor: not-allowed;
+}
+
+.food-filters-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.food-filters-right select {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #e0e0e0;
+  background: #fdfdfd;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .food-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .food-filters-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
